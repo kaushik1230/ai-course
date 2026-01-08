@@ -1,0 +1,129 @@
+@import "tailwindcss";
+
+@theme {
+  --color-BrightYellow: #fffe9f;
+  --color-SunYellow: #ffd480;
+  --color-Orange: #fca180;
+  --color-Salmon: #f56262;
+  --font-roboto: "Roboto", sans-serif;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html,
+body {
+  margin: 0;
+  padding: 0;
+  scroll-behavior: smooth;
+}
+
+html {
+  font-size: 14px;
+}
+
+@media (min-width: 640px) {
+  html {
+    font-size: 15px;
+  }
+}
+
+@media (min-width: 768px) {
+  html {
+    font-size: 16px;
+  }
+}
+
+img {
+  max-width: 100%;
+  height: auto;
+}
+
+::-webkit-scrollbar {
+  width: 8px;
+  height: 8px;
+}
+
+::-webkit-scrollbar-track {
+  background: #f1f1f1;
+}
+
+::-webkit-scrollbar-thumb {
+  background: #888;
+  border-radius: 4px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: #555;
+}
+
+button,
+input,
+select,
+textarea {
+  min-height: 44px;
+  min-width: 44px;
+}
+
+@media (min-width: 768px) {
+  button,
+  input,
+  select,
+  textarea {
+    min-height: auto;
+    min-width: auto;
+  }
+}
+
+input,
+select,
+textarea {
+  font-size: 16px;
+}
+
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+  }
+  to {
+    opacity: 1;
+  }
+}
+
+.animate-fade-in {
+  animation: fadeIn 0.3s ease-in-out;
+}
+
+textarea {
+  resize: vertical;
+}
+
+@media (hover: hover) and (pointer: fine) {
+  button:hover {
+    transform: translateY(-2px);
+  }
+}
+
+@media (hover: none) and (pointer: coarse) {
+  button:active {
+    transform: scale(0.98);
+  }
+}
+
+@media (max-width: 640px) {
+  .space-x-2 {
+    margin-right: 0.5rem;
+  }
+}
+
+:focus-visible {
+  outline: 2px solid var(--color-Orange);
+  outline-offset: 2px;
+}
+
+@media (max-width: 640px) {
+  body {
+    line-height: 1.6;
+  }
+}
